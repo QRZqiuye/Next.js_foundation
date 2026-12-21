@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default async function BlogDatailPage({
     params,
 }: Readonly<{
@@ -17,6 +19,9 @@ export default async function BlogDatailPage({
                 주소창의 숫자를 다른 글자나 숫자로 바꿔 보세요.
                 화면의 숫자가 실시간으로 변하는 것을 볼수 있습니다.
             </p>
+            <Link href="/blog" className="inline-block bg-slate-100 text-slate-600 px-5 py-2 rounded-xl text-sm font-medium hover:bg-slate-200 transition">
+            목록으로 돌아 가기
+            </Link>
         </div>
     );
 }
